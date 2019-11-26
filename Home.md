@@ -21,6 +21,7 @@ In addition, this project will include:
 *  A production README
 
 **Wireframes**
+
 The app will consist of a single screen that will display the svg circles of the hottest songs on the island at the moment. It will will also consist of my linkedIn and github pages as well.
 
 **Technologies**
