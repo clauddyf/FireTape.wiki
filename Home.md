@@ -3,7 +3,7 @@ Welcome to the FireTape wiki!
 
 **Background**
 
-FireTape is an interactive application that uses data scraped from the Billboard Top 100 to display the weeks top artist, songs, and albums in the beautiful island of Jamaica. A user can use this data to establish a playlist to vibe with before, during, or even after their trip. A user can also see what songs they are most likely to hear when they get to the Island. 
+FireTape is an interactive application that uses data scraped from the Last.fm to display the weeks top artist, songs, and albums in the beautiful island of Jamaica. A user can use this data to establish a playlist to vibe with before, during, or even after their trip. A user can also see what songs they are most likely to hear when they get to the Island. 
 
 There are many ways that the user can interpret the data shown, and how the application will be implemented will be outlined below in the Functionality & MVP.
 
@@ -39,7 +39,7 @@ Day 1:
    *  Creating entry file
    *  Setup node modules
    *  Get webpack running
-   *  Learn more about the Billboard API and other music api's available
+   *  Learn more about the Last.fm API and other music api's available
  Day 2: 
    *  Complete the background image on the application
    *  Create the correct component files
